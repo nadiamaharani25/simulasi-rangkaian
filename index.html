@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Lab Rangkaian Listrik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>⚡ Virtual Lab Rangkaian Listrik</h1>
+  <p style="color: #fbf9f9;">Pilih jenis rangkaian dan nyalakan saklar</p>
+
+  <select id="mode" onchange="changeMode()">
+    <option value="seri">Rangkaian Seri</option>
+    <option value="paralel">Rangkaian Paralel</option>
+  </select>
+
+  <button onclick="toggle()">Saklar ON / OFF</button>
+  <button onclick="offLamp1()">Matikan Lampu 1</button>
+  <button onclick="offLamp2()">Matikan Lampu 2</button>
+
+  <div class="circuit">
+    <div class="box-layout">
+      <div id="lamp1" class="lamp">💡</div>
+      <div id="lamp2" class="lamp">💡</div>
+    </div>
+    
+  </div>
+
+  <p id="info"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

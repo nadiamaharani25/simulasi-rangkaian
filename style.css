@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #4535ee;
+  }
+  
+  h1 {
+    margin: 0 auto;
+    color: #fff;
+    font-weight: 600;
+    background: #f280e7;
+  }
+
+  .circuit {
+    margin: 40px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .box-layout {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    width: 30%;
+    height: 200px;
+    border-radius: 10px;
+    background:  rgb(251, 249, 249, 0.3);
+  }
+  
+  .lamp {
+    font-size: 70px;
+    opacity: 0.3;
+    transition: 0.3s;
+    margin: 50px;
+  }
+  
+  .lamp.on {
+    opacity: 1;
+    filter: drop-shadow(0 0 20px gold);
+  }
+  
+  .lamp.broken {
+    opacity: 0.15;
+    filter: grayscale(100%);
+  }
+  
+  .text-white {
+    color: #fff;
+    font-weight: 600;
+  }
+  
